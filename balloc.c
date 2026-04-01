@@ -4,7 +4,9 @@
 #include <stdlib.h>
 #include <time.h>
 
-#define BALLOC_VERSION "1.2.1"
+#include "balloc.h"
+
+#define BALLOC_VERSION "1.2.2"
 
 static void *(*_b_malloc)(size_t) = NULL;
 static void (*_b_free)(void *) = NULL;

@@ -1,3 +1,5 @@
+#pragma once
+
 #include <stddef.h>
 
 void *b_malloc(size_t size);
